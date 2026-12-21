@@ -82,6 +82,8 @@ Useful categories include:
 * Animation generation — AI-assisted skeletal animation and motion synthesis
 * 3D asset classification — automatically tagging and categorizing large model libraries
 
+- [Seele AI](https://www.seeles.ai/3d-generator) — Set a polygon budget when turning reference art into a textured mesh for a real-time 3D scene.
+
 When evaluating any AI modeling tool, check the license terms for generated output carefully — some services restrict commercial use of AI-generated meshes or textures, which matters if you plan to sell or redistribute the resulting assets.
 
 ### AI for 3D Development
